@@ -1,0 +1,8 @@
+1. Make a free account on github.com. Click "New repository", name it return-khata, choose Public, Create.
+2. "Add file" > "Upload files": upload index.html and build.py. Commit.
+3. "Add file" > "Create new file". As the name type: .github/workflows/update.yml
+   Paste the contents of update.yml and commit.
+4. Settings > Pages > Source "Deploy from a branch", branch main, folder /(root). Save.
+5. Actions tab > "Update NAV" > "Run workflow". Wait for the green tick.
+6. Open https://YOUR-USERNAME.github.io/return-khata/
+If there is a red cross, open it, copy the error text and send it to me.
